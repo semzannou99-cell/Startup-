@@ -1,0 +1,224 @@
+
+/* -------------------------
+   RESET DES MARGES ET PADDING
+------------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* -------------------------
+   STYLES GÉNÉRAUX
+------------------------- */
+body {
+    background-color: #fff0f0; /* léger fond rosé */
+    color: #333;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: #8B0000; /* liens rouge vin */
+}
+
+a:hover {
+    color: #ff4c4c; /* survol plus clair */
+}
+
+/* -------------------------
+   HEADER
+------------------------- */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #8B0000; /* rouge vin */
+    color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header .logo {
+    display: flex;
+    align-items: center;
+}
+
+header .logo img {
+    width: 60px;
+    height: 60px;
+    margin-right: 15px;
+    border-radius: 50%; /* logo rond */
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+header nav ul li a {
+    color: #fff;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+/* -------------------------
+   SECTION PRINCIPALE (ACCUEIL)
+------------------------- */
+.main-section {
+    text-align: center;
+    padding: 100px 20px;
+    background-color: #fff0f0;
+}
+
+.main-section h2 {
+    font-size: 2.5rem;
+    color: #8B0000;
+    margin-bottom: 20px;
+}
+
+.main-section p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.main-section img {
+    max-width: 80%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(139,0,0,0.3);
+}
+
+/* -------------------------
+   SECTION SERVICES
+------------------------- */
+#services {
+    background-color: #fff;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+#services h2 {
+    font-size: 2rem;
+    color: #8B0000;
+    margin-bottom: 50px;
+}
+
+.services-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    background-color: #fff0f0;
+    padding: 20px;
+    border-radius: 15px;
+    width: 300px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(139,0,0,0.3);
+}
+
+.service-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    color: #8B0000;
+    margin-bottom: 10px;
+}
+
+.service-card p {
+    font-size: 1rem;
+}
+
+/* -------------------------
+   SECTION CONTACT
+------------------------- */
+#contact {
+    padding: 80px 20px;
+    background-color: #fff0f0;
+    text-align: center;
+}
+
+#contact h2 {
+    color: #8B0000;
+    margin-bottom: 40px;
+    font-size: 2rem;
+}
+
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+input, textarea {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #8B0000;
+    font-size: 1rem;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #ff4c4c;
+}
+
+button {
+    padding: 12px;
+    background-color: #8B0000;
+    color: #fff;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #ff4c4c;
+}
+
+/* -------------------------
+   FOOTER
+------------------------- */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #8B0000;
+    color: #fff;
+}
+
+/* -------------------------
+   RESPONSIVE
+------------------------- */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .services-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+
